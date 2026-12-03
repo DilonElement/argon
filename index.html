@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пять лиц одной смерти — Аргон</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cover">
+    <div class="bg" aria-hidden="true"><img id="bgImg" src="images/page.jpg" alt=""></div>
+
+    <main class="stage" id="stage">
+        <div class="viewport" id="viewport">
+            <div class="flow" id="flow"></div>
+        </div>
+    </main>
+
+    <div class="cover" id="cover" role="button" tabindex="0" aria-label="Открыть книгу">
+        <div class="cover-frame">
+            <p class="cover-kicker">Ваншот · мир Аргон</p>
+            <h1 class="cover-title" id="coverTitle">Пять лиц одной смерти</h1>
+            <p class="cover-sub">Часть 1</p>
+            <p class="cover-foot">по записи канала «Легенды Гласят»</p>
+        </div>
+    </div>
+
+    <button class="nav-arrow nav-prev" id="navPrev" aria-label="Предыдущая страница" title="Назад (←)">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <button class="nav-arrow nav-next" id="navNext" aria-label="Следующая страница" title="Вперёд (→)">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+
+    <script src="data/book.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
